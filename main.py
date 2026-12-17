@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kitchen Perfumery: an inspired-by Libre recipe for one small bottle."""
+"""Kitchen Perfumery: an inspired-by Libre recipe, weighed in grams, for one small bottle."""
 import os
 
 ENTRY = """Kitchen Libre (inspired-by, not the original formula)
